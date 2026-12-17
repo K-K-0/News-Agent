@@ -26,7 +26,7 @@ def generate_newsletter(summaries):
 
         You are a professional AI newsletter writer.
 
-        Create a weekly newsletter about latest AI agent news.
+        Create a weekly newsletter about latest news.
 
         Use these articles:
 
@@ -42,7 +42,7 @@ def generate_newsletter(summaries):
 
         Write a short introduction.
 
-        ## Top AI Agent News
+        ## Top News
 
         For each article include:
 

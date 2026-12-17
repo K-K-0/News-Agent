@@ -8,7 +8,7 @@ def summarize_article(article):
 
         You are an AI news editor.
 
-        Summarize this AI news article.
+        Summarize this news article in detail.
 
         Article Title:
         {article['title']}
@@ -21,8 +21,6 @@ def summarize_article(article):
         1. What happened?
         2. Why is it important?
         3. Impact on AI industry
-
-        Keep it under 120 words.
 
     """
     response = llm.invoke(prompt)
@@ -41,5 +39,6 @@ def summarize_articles(articles):
 
         summary = summarize_article(article)
         summaries.append(summary)
+    print(summaries)
 
     return summaries

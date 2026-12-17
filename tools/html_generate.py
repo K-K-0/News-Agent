@@ -4,11 +4,6 @@ import markdown
 
 def generate_html(markdown_content):
 
-    """
-    Convert markdown newsletter into HTML
-    """
-
-
     html_body = markdown.markdown(
 
         markdown_content,

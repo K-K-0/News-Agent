@@ -1,1 +1,3 @@
 /venv
+.env
+/home/k-k/news_agent/.env
