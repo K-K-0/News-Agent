@@ -8,7 +8,7 @@ client = TavilyClient(
     api_key=os.getenv("TAVILY_API_KEY")
 )
 
-def search_ai_news(query: str, max_results=7):
+def search_news(query: str, max_results=7):
 
    
     response = client.search(
@@ -26,11 +26,8 @@ def search_ai_news(query: str, max_results=7):
         articles.append({
 
             "title": item["title"],
-
             "url": item["url"],
-
             "content": item["content"]
-
         })
 
     return articles
