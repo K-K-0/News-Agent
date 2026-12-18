@@ -4,8 +4,7 @@ from agent.graph import Agent
 result = Agent.invoke(
 
     {
-        "goal":
-        "Create a weekly newsletter on latest indian political developments",
+        "goal": "chattisgarh news",
 
         "articles": [],
 
@@ -17,9 +16,13 @@ result = Agent.invoke(
 
         "score": 0,
 
-        "mode": "auto",
+        "mode": "human",
 
-        "output_files": {}
+        "output_files": {},
+
+        "revision_count": 0,
+
+        "approved":False,
 
     }
 

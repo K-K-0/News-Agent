@@ -9,4 +9,6 @@ class NewsletterState(TypedDict):
     review: str
     score: int
     mode: str
+    approved: bool
     output_files: dict
+    revision_count: int
